@@ -47,7 +47,7 @@ verb or a CDP client against `http://127.0.0.1:9222`.
   scripts.
 - `chrome-windows/` — the staged browser extension (`manifest.json`,
   `rules.json`, `content.js`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
