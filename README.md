@@ -42,7 +42,7 @@ verb or a CDP client against `http://127.0.0.1:9222`.
 ## Layout
 
 - `charly.yml` — the `chrome-cdp` candy entity (description, `require`, `candy`,
-  `path_append`, env, port, service, plan).
+  `path_append`, env, provide, service, plan).
 - `chrome-wrapper`, `chrome-restart`, `browser-open`, `cdp-proxy` — the installed
   scripts.
 - `chrome-windows/` — the staged browser extension (`manifest.json`,

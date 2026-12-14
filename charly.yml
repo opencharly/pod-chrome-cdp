@@ -30,8 +30,9 @@ chrome-cdp:
             BROWSER: "browser-open"
         env_provide:
             BROWSER_CDP_URL: "http://{{.ContainerName}}:9222"
-        port:
-            - 9222
+        provide:
+            endpoint:
+                port-9222: {port: 9222}
         service:
             - name: cdp-proxy
               exec: "%(ENV_HOME)s/.local/bin/cdp-proxy"

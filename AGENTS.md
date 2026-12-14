@@ -9,7 +9,7 @@ the helper scripts it installs (`chrome-wrapper`, `chrome-restart`,
 Canonical files:
 
 - `charly.yml` — the `chrome-cdp:` candy entity (description, `require`, `candy`,
-  `path_append`, env, port, service, plan).
+  `path_append`, env, provide, service, plan).
 - `chrome-wrapper`, `chrome-restart`, `browser-open`, `cdp-proxy` — the scripts
   copied into `~/.local/bin`.
 - `chrome-windows/` — the browser extension staged under `~/.local/share`.
