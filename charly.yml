@@ -9,8 +9,7 @@ chrome-cdp:
             chrome-windows browser extension under ~/.local/share; symlinks
             google-chrome-stable to the wrapper; and runs cdp-proxy as the
             always-restart `cdp-proxy` service forwarding published port 9222 to
-            Chrome's internal 9223. Composes /charly-selkies:chrome-devtools-mcp
-            for the MCP server. Every fact below is observable: the installed
+            Chrome's internal 9223. Every fact below is observable: the installed
             scripts and their CDP/UA configuration, the staged extension, the
             running proxy service, and the HTTP 200 Chrome's /json/version
             endpoint returns through the proxy. Container-only — every feature
@@ -22,8 +21,6 @@ chrome-cdp:
             # checks AND is the chrome-headless CDP driver, so requiring it puts plugin-cdp in
             # every composing image's closure for collectReferencedPluginWords to load.
             - '@github.com/opencharly/plugin-cdp/candy/plugin-cdp:v2026.271.2310'
-        candy:
-            - '@github.com/opencharly/pod-chrome-devtools-mcp:v2026.274.0417'
         path_append:
             - "~/.local/bin"
         env:
