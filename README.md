@@ -14,7 +14,6 @@ that make a containerized Chrome drivable.
 | Port | `9222` (published; forwards to Chrome's internal `9223`) |
 | Service | `cdp-proxy` (`restart: always`) |
 | Requires | `layer-chrome`, `layer-supervisord`, `plugin-cdp` |
-| Composes | `pod-chrome-devtools-mcp` |
 | Env | `BROWSER=browser-open`; `env_provide` `BROWSER_CDP_URL` |
 | Scripts | `chrome-wrapper`, `chrome-restart`, `browser-open`, `cdp-proxy` in `~/.local/bin` |
 | Extension | `chrome-windows` staged under `~/.local/share` |
@@ -56,6 +55,5 @@ verb or a CDP client against `http://127.0.0.1:9222`.
   builds on; the closest owning procedure for the browser surface.
 - `/charly-check:cdp` — the declarative `cdp:` check verb served by `plugin-cdp`
   (a related check-verb skill, not the owning skill).
-- `/charly-selkies:chrome-devtools-mcp` — the MCP server composed by this candy.
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder
 - [`opencharly/opencharly`](https://github.com/opencharly/opencharly) — the umbrella
